@@ -1,0 +1,27 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.2*%
+%TF.CreationDate,2025-06-30T18:27:01+05:30*%
+%TF.ProjectId,Project 4 - MCU Datalogger,50726f6a-6563-4742-9034-202d204d4355,1*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,NonPlated,1,2,NPTH,Drill*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.2) date 2025-06-30 18:27:01*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentDrill*%
+%ADD10C,2.100000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,H1*%
+X156855000Y-80010000D03*
+%TO.C,H2*%
+X156855000Y-109855000D03*
+%TO.C,H3*%
+X201930000Y-80010000D03*
+%TO.C,H4*%
+X201930000Y-109855000D03*
+M02*
